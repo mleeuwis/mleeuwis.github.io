@@ -59,16 +59,20 @@ layout: home
 
 ## Featured Projects
 {% assign projs = site.projects | sort: "date" | reverse %}
-{% if projs and projs.size > 0 %}
+<div class="projects-list">
 {% for p in projs limit:3 %}
-### [{{ p.title }}]({{ p.url | relative_url }})
-{{ p.summary | default: p.excerpt | strip_html | truncate: 180 }}
-
+  <article class="project-row project-row-small">
+    <a class="project-thumb" href="{{ p.url | relative_url }}">
+      <img src="{{ p.image | relative_url }}" alt="{{ p.image_alt | default: p.title }}">
+    </a>
+    <div class="project-text">
+      <h3 class="project-title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+      <p>{{ p.summary | default: p.excerpt | strip_html | truncate: 180 }}</p>
+    </div>
+  </article>
 {% endfor %}
+</div>
 <p><a href="{{ "/projects/" | relative_url }}">All projects →</a></p>
-{% else %}
-_ No projects yet. Add files in `_projects/` with a `summary:` in the front matter. _
-{% endif %}
 
 ---
 

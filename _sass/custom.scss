@@ -1,3 +1,4 @@
+/* Projects: code to print the projects list and thumbnail */
 .projects-list { display: grid; gap: 1.25rem; }
 
 .project-row {
@@ -24,6 +25,10 @@
   .project-row { grid-template-columns: 1fr; }
   .project-thumb img { width: 100%; height: auto; }
 }
+
+/* Home page: smaller thumbnails for featured projects */
+.project-row-small { grid-template-columns: 100px 1fr; }
+.project-row-small .project-thumb img { width: 100px; height: 100px; }
 
 
 /* Academicons: match the size and colour of Minima's built-in social icons */
