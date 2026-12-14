@@ -2,7 +2,7 @@
 layout: project
 title: "Energetic optimization in standing and gait initiation"
 date: 2026-07-08
-summary: Are balance and gait intitiation driven by a minimization of energy expenditure?
+summary: Are balance and gait initiation driven by a minimization of energy expenditure?
 tags: [posture, biomechanics, OpenSim, gait]
 status: "Published"
 collaborators:

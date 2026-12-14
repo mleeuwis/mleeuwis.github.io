@@ -4,7 +4,7 @@ title: "Project Inspiration: low-cost mechanical ventilator"
 date: 2021-04-16
 summary: Testing and validation of a rapidly manufacturable, low-cost ventilator design based on the East-Radcliffe ventilator from the Boerhaave Museum in Leiden.
 tags: [medical devices, mechanical ventilator, validation]
-status: "complete"
+status: "Complete"
 collaborators:
    - "TU Delft Project Inspiration team"
 image: /assets/projects/inspiration-ventilator-thumb.png   # path to the thumbnail
