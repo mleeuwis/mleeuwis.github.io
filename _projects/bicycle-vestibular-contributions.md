@@ -2,7 +2,7 @@
 layout: project
 title: "Vestibular contributions to balancing a bicycle"
 date: 2026-01-01
-summary: How do we maintain our balance while bicycling?
+summary: If a bicycle is stable by itself, then what is the role of the rider in balancing it?
 tags: [vehicle dynamics, bicycle]
 status: "Ongoing"
 collaborators:
@@ -16,8 +16,8 @@ image_alt: Bicycle experiment                # optional
 \# code: https://github.com/USER/REPO            # (add if/when public)
 link:
 ---
-## As simple as riding a bike
-Most humans can ride a bicycle without even thinking about it, or that is at least how it feels to us. But how do we maintain our balance? Most work on bicycles has focussed on the stability and mechanics of the bicycle itself. Here, we question the role of the human and how we control the bicycle while riding it.
+## As easy as riding a bike
+Most trained humans can ride a bicycle without even thinking about it, to the point that doing something effortlessly makes it 'as easy as riding a bike'. In this project, we explore how we stabilize ourselves while riding a bicycle, and identify the reflexive pathways between sensory input and muscle output that are responsible for this.
 
 One interesting property of a bicycle is that it is stable by itself when it has a sufficient speed. This can be demonstrated by giving a bicycle without rider a push on a large parking lot, and, if the speed is sufficient, it will remain upright and probably move in a large circular trajectory. So, if the bicycle is stably by itself at those speeds, what is our role? Do we even contribute to the balance of the bicycle if it is stable by itself anyway?
 
