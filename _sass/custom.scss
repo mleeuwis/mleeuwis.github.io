@@ -29,6 +29,9 @@
 /* Academicons: match the size and colour of Minima's built-in social icons */
 .social-media-list .ai { font-size: 16px; color: $grey-color; vertical-align: text-top; }
 
+/* Home page: add more space below the horizontal lines as above them */
+.home hr { margin-bottom: 15px; }
+
 /* Footer: social links in two columns, description beside them (wraps on narrow screens) */
 .footer-columns {
   display: flex;
