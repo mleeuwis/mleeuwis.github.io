@@ -89,6 +89,8 @@ _ No posts yet. Add Markdown files in `_posts/` named `YYYY-MM-DD-title.md`. _
 - **Office:** Erasmus MC, Rotterdam - Ee-1459 
 - **Affiliation:** Department of Neuroscience, Erasmus MC, University Medical Center Rotterdam, Rotterdam 3015 GD, The Netherlands
 
+---
+
 ## Web presence
 
 - [Google Scholar](https://scholar.google.com/citations?user=ta6pSAsAAAAJ&hl=en)  

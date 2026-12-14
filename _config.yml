@@ -7,13 +7,6 @@ theme: minima
 
 minima:
   date_format: "%Y-%m-%d"
-  social_links:
-    github: mleeuwis
-    linkedin: matto-leeuwis
-
-github_username: mleeuwis
-linkedin_username: matto-leeuwis
-orcid: 0009-0009-8728-0589
 
 plugins:
   - jekyll-feed
