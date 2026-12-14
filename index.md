@@ -87,8 +87,10 @@ _ No posts yet. Add Markdown files in `_posts/` named `YYYY-MM-DD-title.md`. _
 
 - **Email:** m.leeuwis@erasmusmc.nl 
 - **Office:** Erasmus MC, Rotterdam - Ee-1459 
-- **Affiliation:** Department of Neuroscience, Erasmus MC, University Medical Center Rotterdam, Rotterdam 3015 GD, The Netherlands
+- **Affiliation:** [Sensorimotor Neuroscience and Biorobotics Lab](https://neuro.nl/research/forbes), Department of Neuroscience, Erasmus MC, University Medical Center Rotterdam, Rotterdam 3015 GD, The Netherlands ([staff page](https://neuro.nl/person/Matto-Leeuwis))
 
+
+<!--
 ---
 
 ## Web presence
@@ -101,3 +103,4 @@ _ No posts yet. Add Markdown files in `_posts/` named `YYYY-MM-DD-title.md`. _
 - [Department website](https://neuro.nl/research/forbes)
 - [Erasmus MC staff page](https://neuro.nl/person/Matto-Leeuwis)
 - [CV](/cv/)
+-->

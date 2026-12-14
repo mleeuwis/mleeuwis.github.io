@@ -37,8 +37,8 @@
   font-size: 15px;
   color: $grey-color;
 }
-.footer-links { flex: 1 1 300px; }
-.footer-description { flex: 1 1 200px; margin: 0; }
+.footer-links { flex: 0 0 auto; }
+.footer-description { flex: 1 1 180px; margin: 0; }
 
 .site-footer .social-media-list {
   display: grid;
