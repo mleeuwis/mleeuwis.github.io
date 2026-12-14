@@ -72,7 +72,7 @@ layout: home
   </article>
 {% endfor %}
 </div>
-<p><a href="{{ "/projects/" | relative_url }}">All projects →</a></p>
+<p><a href="{{ "/projects/" | relative_url }}">See all projects →</a></p>
 
 ---
 
