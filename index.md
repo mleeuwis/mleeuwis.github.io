@@ -34,7 +34,7 @@ layout: home
 
 ---
 
-# News
+## News
 {% assign items = site.news | sort: "date" | reverse %}
 {% if items and items.size > 0 %}
 <ul class="news-list">
@@ -57,7 +57,7 @@ layout: home
 
 ---
 
-# Featured Projects
+## Featured Projects
 {% assign projs = site.projects | sort: "date" | reverse %}
 {% if projs and projs.size > 0 %}
 {% for p in projs limit:3 %}
@@ -82,3 +82,20 @@ _ No projects yet. Add files in `_projects/` with a `summary:` in the front matt
 {% else %}
 _ No posts yet. Add Markdown files in `_posts/` named `YYYY-MM-DD-title.md`. _
 {% endif %} -->
+
+## Contact
+
+- **Email:** m.leeuwis@erasmusmc.nl 
+- **Office:** Erasmus MC, Rotterdam - Ee-1459 
+- **Affiliation:** Department of Neuroscience, Erasmus MC, University Medical Center Rotterdam, Rotterdam 3015 GD, The Netherlands
+
+## Web presence
+
+- [Google Scholar](https://scholar.google.com/citations?user=ta6pSAsAAAAJ&hl=en)  
+- [ORCID](https://orcid.org/0009-0009-8728-0589)  
+- [ResearchGate](https://www.researchgate.net/profile/Matto-Leeuwis)  
+- [GitHub](https://github.com/mleeuwis)  
+- [LinkedIn](https://www.linkedin.com/in/matto-leeuwis/)  
+- [Department website](https://neuro.nl/research/forbes)
+- [Erasmus MC staff page](https://neuro.nl/person/Matto-Leeuwis)
+- [CV](/cv/)

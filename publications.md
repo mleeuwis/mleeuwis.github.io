@@ -2,8 +2,8 @@
 layout: page
 title: Publications
 permalink: /publications/
-redirect_to: "https://scholar.google.com/citations?user=0009-0009-8728-0589"
+redirect_to: "https://scholar.google.com/citations?user=ta6pSAsAAAAJ&hl=en"
 ---
 
 If you are not redirected automatically, see my
-[Google Scholar profile](https://scholar.google.com/citations?user=0009-0009-8728-0589).
+[Google Scholar profile](https://scholar.google.com/citations?user=ta6pSAsAAAAJ&hl=en).
