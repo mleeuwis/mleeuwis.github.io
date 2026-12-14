@@ -28,3 +28,23 @@
 
 /* Academicons: match the size and colour of Minima's built-in social icons */
 .social-media-list .ai { font-size: 16px; color: $grey-color; vertical-align: text-top; }
+
+/* Footer: social links in two columns, description beside them (wraps on narrow screens) */
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  font-size: 15px;
+  color: $grey-color;
+}
+.footer-links { flex: 1 1 300px; }
+.footer-description { flex: 1 1 200px; margin: 0; }
+
+.site-footer .social-media-list {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 5px 2rem;
+  list-style: none;
+  margin: 0;
+}
+.site-footer .social-media-list li { float: none; margin: 0; padding: 0; }
