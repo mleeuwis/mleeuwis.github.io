@@ -13,6 +13,7 @@ plugins:
   - jekyll-seo-tag
   - jekyll-paginate
   - jekyll-redirect-from
+  - jekyll-sitemap
 
 # Navigation: list the pages that should appear in the header
 header_pages:
