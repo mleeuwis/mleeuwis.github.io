@@ -11,14 +11,17 @@ collaborators:
    - "Lucy Bennett"
    - "Emma Schippers"
    - "Marieke Vassen"
+   - "Bram Sterke"
    - "Katie Poggensee"
    - "Heike Vallery"
 image: /assets/projects/ziggy-thumb.jpg   # path to the thumbnail
-image_alt: Wheelchair pushed from the side                # optional
+image_alt: Caregiver walking beside a wheelchair user while pushing the wheelchair from the side, as published in Leeuwis et al. (2024, PLOS ONE).                # optional
 \# code: https://github.com/USER/REPO            # (add if/when public)
 link: https://doi.org/10.1371/journal.pone.0307759
 ---
-Traditional wheelchairs are pushed from behind the occupant, which hinders eye contact and communication. It was proposed that the wheelchair be pushed from the side using a push bar to place the caregiver beside the occupant. However, this method requires the caregiver to exert continuous effort to maintain a straight trajectory because the force at the lateral push location generates a moment. This study explores simple modifications to the front castor wheel of the wheelchair that allow pushing it from the side without additional effort. We used a three-dimensional dynamic model of the castor wheel to predict the effects of altering its dimensions and rake, cant, and bank angle and present a simplified steady-state solution. Experimental results support the model's predictions, and a proof-of-concept experiment with a wheelchair showed that it is possible to push a wheelchair from the side without increasing forces or moments. The results also confirmed that the lateral ground reaction force generated on the castor wheel is proportional to the normal force and the cant angle, which can counter the moment caused by the lateral push location. The implications of this model extend beyond wheelchair design and can be applied to other applications that use castor wheels, such as robotics, trolleys, and walkers.
+Traditional wheelchairs are pushed from behind the occupant, which means the caregiver and occupant cannot see each other. This position makes it hard to communicate, and is less social than walking next to each other. Pushing a wheelchair while walking next to the occupant would solve this. However, pushing from next to the wheelchair would make the wheelchair turn, requiring a constant effort from the caregiver to maintain a straight trajectory.
+
+In this work, we explore a simple modification to the front castor wheel of the wheelchair that allows pushing it from the side without additional effort. By introducing a small slant angle, the castor wheel provides a force that counteracts the rotation caused by pushing the wheelchair from the side, allowing the caregiver to push the wheelchair from the lateral position without exerting effort to maintain a straight trajectory. 
 
 <figure>
   <video controls preload="metadata" playsinline
@@ -30,16 +33,21 @@ Traditional wheelchairs are pushed from behind the occupant, which hinders eye c
   <figcaption>Wheelchair being pushed from the side</figcaption>
 </figure>
 
-## Thesis
-During my MSc thesis I developed a multibody dynamic model of the wheelchair to simulate how our modification of the castor wheel affected the system. We found that the cant (i.e., slant or tilt) of the swivel axis proportionally increased the lateral force it generates. This lateral force turns the wheelchair to one side. By letting the caregiver push using a lateral extending bar the wheelchair moves in a straight line. The thesis contains a simulation of a whole wheelchair to estimate the curvature of trajectories given the parameters of the wheelchair and castor wheel. The publication simplified the representation by validating the dynamics of the castor wheel itself.
+## How it works
+In a regular castor wheel the swivel axis is vertical, so the wheel simply follows the direction of travel. When the swivel axis is tilted sideways (the cant angle), the wheel generates a lateral ground reaction force. When chosen appropriately, this cant angle can be used to generate a force that counteracts the turn caused by pushing the wheelchair from the side, meaning it can be pushed from beside the occupant without additional effort.
 
-MSc thesis: [The Dynamics of Non-upright Castor Wheels and Their Application for Pushing Wheelchairs from the Side](https://resolver.tudelft.nl/uuid:40db5c5a-225d-44c9-9447-93b7ccffac88)
+During my MSc thesis at TU Delft, supervised by Heike Vallery, I developed a three-dimensional dynamic model of such a castor wheel, which predicts how its dimensions and its rake, cant and bank angles generate this force. In treadmill experiments, we confirmed that the force is proportional to the normal force on the wheel and to the cant angle, providing us with a simple equation that can be used to pick the cant angle. Choosing a suitable cant angle therefore lets this force cancel the turning moment caused by pushing from the side.
 
 ![Overview of wheelchair castor wheel](/assets/projects/wheelchair-castor-wheel-overview.svg)
 
 ## Ziggy mobility
-This project led to the formation of Ziggy Mobility by Lucy Bennett and Job Sesink. Ziggy Mobility aims to bring a wheelchair to the market.
+This project led to the formation of [Ziggy Mobility](https://www.ziggy-mobility.nl/), a startup company led by Lucy Bennett and Job Sesink that aims to bring a wheelchair that can be pushed from the side to the market. Follow the progress on [the Ziggy Mobility LinkedIn page](https://www.linkedin.com/company/ziggy-mobility/) or the [Website](https://www.ziggy-mobility.nl/).
 
-Ziggy Mobility: [Website](https://www.ziggy-mobility.nl/) | [LinkedIn](https://www.linkedin.com/company/ziggy-mobility/)
+## Publication and resources
+- **Paper (open access):** Leeuwis M, Sesink J, Bennett L, Schippers E, Vassen MW, Sterke BT, Poggensee KL, Vallery H (2024). [A slanted castor wheel enables pushing manual wheelchairs from the side to improve social interaction](https://doi.org/10.1371/journal.pone.0307759). *PLOS ONE* 19(9): e0307759.
+- **Code and data:** [MATLAB model, experimental data and supplementary videos on 4TU.ResearchData](https://doi.org/10.4121/82afa4e1-bdf1-4bf4-8682-32e62f6c3d68.v1)
+- **MSc thesis:** [The Dynamics of Non-upright Castor Wheels and Their Application for Pushing Wheelchairs from the Side](https://resolver.tudelft.nl/uuid:40db5c5a-225d-44c9-9447-93b7ccffac88) (TU Delft, 2022). The thesis includes a simulation of the complete wheelchair, which predicts how far it curves for a given wheelchair and castor wheel design; the paper focuses on validating the dynamics of the castor wheel itself.
+- **Patent:** [NL2033392B1, *Wheelchair*](https://worldwide.espacenet.com/patent/search/family/084331279/publication/NL2033392B1?q=pn%3DNL2033392B1) (Espacenet)
+- **Ziggy Mobility website** [Ziggy Mobility](https://www.ziggy-mobility.nl/)
 
-Patent: [Wheelchair](https://worldwide.espacenet.com/patent/search/family/084331279/publication/NL2033392B1?q=pn%3DNL2033392B1)
+
